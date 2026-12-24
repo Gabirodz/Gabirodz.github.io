@@ -19,6 +19,8 @@ h2{font-size:clamp(40px,5vw,58px)}
 .go,.private{text-align:right}
 .private{color:#636673}
 article img{display:block;width:100%;height:auto;margin:26px auto 0;border:1px solid var(--rule);border-radius:6px}
+code{font:14px/1.5 monospace;color:#1c2231;background:#efeee6;padding:2px 5px;border-radius:4px;display:inline-block;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere}
+article p a{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
 a:hover,a:hover h3,footer a{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
 .row:hover{text-decoration:none}
 footer{border-top:1px solid;padding:32px 0}
